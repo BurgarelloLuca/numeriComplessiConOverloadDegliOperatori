@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "numeriComplessiConOverloadDegliOperatori", "numeriComplessiConOverloadDegliOperatori\numeriComplessiConOverloadDegliOperatori.csproj", "{DBF46462-1E21-439F-BA4E-73AECF536434}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Library", "Library\Library.csproj", "{C9924229-C9EC-482D-9A8C-C6A5ABC2C611}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DBF46462-1E21-439F-BA4E-73AECF536434}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBF46462-1E21-439F-BA4E-73AECF536434}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBF46462-1E21-439F-BA4E-73AECF536434}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBF46462-1E21-439F-BA4E-73AECF536434}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9924229-C9EC-482D-9A8C-C6A5ABC2C611}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9924229-C9EC-482D-9A8C-C6A5ABC2C611}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9924229-C9EC-482D-9A8C-C6A5ABC2C611}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9924229-C9EC-482D-9A8C-C6A5ABC2C611}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {458843F2-54FD-4789-B7C8-3E2D9167BCD0}
+	EndGlobalSection
+EndGlobal
